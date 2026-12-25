@@ -1,5 +1,6 @@
 ---
 layout: default
+image: /assets/rahul-gulati.jpg
 ---
 <section class="hero">
   <div class="who">
@@ -14,9 +15,9 @@ layout: default
   </div>
   {% assign featured = site.posts | where_exp: "p", "p.featured" | sort: "featured" %}
   {% assign big = site.photo %}{% if big == "" %}{% assign big = featured[1].image %}{% endif %}
-  <div class="slashes" aria-hidden="true">
-    <div style="background-image:url('{{ big | relative_url }}')"></div>
-    <div></div>
+  <div class="slashes">
+    <div {% if site.photo != "" %}role="img" aria-label="Portrait of {{ site.title }}"{% else %}aria-hidden="true"{% endif %} style="background-image:url('{{ big | relative_url }}')"></div>
+    <div aria-hidden="true"></div>
   </div>
 </section>
 

@@ -5,7 +5,7 @@ description: "Rahul Gulati leads product management for Amazon Bedrock AgentCore
 about: "I lead product management at AWS for AgentCore runtime instances and AWS CodeBuild, which hundreds of thousands of customers use every week. Along the way I helped launch PartyRock, now home to more than a million generative AI apps. I started out as an engineer, founded a tutoring startup, and have taught computer science at HTW Berlin."              # short intro paragraph; Markdown allowed
 
 # Optional portrait, e.g. /assets/me.jpg. Fills the large slash on the home page.
-photo: ""
+photo: /assets/rahul-gulati.jpg
 
 # Put your PDF in assets/ and set the path, e.g. /assets/resume.pdf
 resume: ""
