@@ -1,5 +1,25 @@
 # Newest first. The section stays hidden while this is empty.
-# - role: Job title
-#   company: Company
-#   years: 2020 to now
-#   summary: One sentence on what you did and what changed because of it.
+- role: Product Management
+  company: Amazon Web Services
+  years: 2017 to now
+  summary: I lead product management for AgentCore runtime instances and AWS CodeBuild. Earlier, I helped launch PartyRock, owned the product experience for Amazon CodeCatalyst Dev Environments, and turned AWS Resource Groups from a console feature into a platform other AWS services build on.
+- role: Visiting Lecturer
+  company: HTW Berlin
+  years: 2024 to 2025
+  summary: Taught introductory computer science to undergraduates in cyber security and business.
+- role: Lead Product Manager
+  company: Hermes Germany
+  years: 2016 to 2017
+  summary: Built a Stripe-like API product for international e-commerce shipments.
+- role: Product Manager
+  company: MobStac
+  years: 2011 to 2016
+  summary: Joined as one of the first engineers and became the first product manager. Launched products that brought online traffic to offline businesses, including an app featured in Apple's App Store Best of 2016.
+- role: Founder
+  company: TipTapGo
+  years: "2015"
+  summary: Made it easy to find a tutor, with hundreds of in-person classes from mathematics to music. I closed it when we couldn't make the business sustainable.
+- role: Research and Development Engineer
+  company: CRMIT
+  years: 2010 to 2011
+  summary: Shipped the company's first BlackBerry and Android apps for Oracle CRM customers.

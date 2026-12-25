@@ -1,8 +1,8 @@
 # ---- Edit these ----
 title: Rahul Gulati
-tagline: ""            # one line under your name
-description: ""        # used by search engines and link previews
-about: ""              # short intro paragraph; Markdown allowed
+tagline: "I build products for software builders."
+description: "Rahul Gulati leads product management for Amazon Bedrock AgentCore runtime instances and AWS CodeBuild."        # used by search engines and link previews
+about: "I lead product management at AWS for AgentCore runtime instances and AWS CodeBuild, which hundreds of thousands of customers use every week. Along the way I helped launch PartyRock, now home to more than a million generative AI apps. I started out as an engineer, founded a tutoring startup, and have taught computer science at HTW Berlin."              # short intro paragraph; Markdown allowed
 
 # Optional portrait, e.g. /assets/me.jpg. Fills the large slash on the home page.
 photo: ""
