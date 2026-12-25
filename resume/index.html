@@ -1,0 +1,31 @@
+---
+layout: page
+title: Resume
+---
+<div class="print-only">
+  <h1>{{ site.title }}</h1>
+  <p class="lead">{{ site.tagline }}</p>
+  <p><a href="https://rahulgulati.com">rahulgulati.com</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/rahulgulati86">linkedin.com/in/rahulgulati86</a></p>
+  <p>{{ site.about }}</p>
+  <h2 class="sub">Experience</h2>
+</div>
+{% if site.resume != "" %}<p class="download"><a class="button" href="{{ site.resume | relative_url }}" download>Download PDF</a></p>{% endif %}
+  <ol class="work">
+    {% for w in site.data.work %}
+    <li><p class="years">{{ w.years }}</p><div><h3>{{ w.role }}, {{ w.company }}</h3><p>{{ w.summary }}</p></div></li>
+    {% endfor %}
+  </ol>
+<div class="print-only">
+  <h2 class="sub">Recent launches at AWS</h2>
+  <ol class="work short">
+    {% for l in site.data.launches limit: 3 %}
+    <li><p class="years">{{ l.date | date: "%b %Y" }}</p><div><h3><a href="{{ l.url }}">{{ l.title }}, {{ l.product }}</a></h3></div></li>
+    {% endfor %}
+  </ol>
+</div>
+  <h2 class="sub">Education</h2>
+  <ol class="work">
+    {% for e in site.data.education %}
+    <li><p class="years">{{ e.years }}</p><div><h3>{{ e.degree }}</h3><p>{{ e.school }}</p></div></li>
+    {% endfor %}
+  </ol>

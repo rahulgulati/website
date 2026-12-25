@@ -8,7 +8,7 @@ about: "I lead product management at AWS for AgentCore runtime instances and AWS
 photo: /assets/rahul-gulati.jpg
 
 # Put your PDF in assets/ and set the path, e.g. /assets/resume.pdf
-resume: ""
+resume: /assets/rahul-gulati-resume.pdf
 
 # Free key from https://web3forms.com. It is meant to be public.
 web3forms_key: ""

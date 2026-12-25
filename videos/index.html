@@ -1,0 +1,16 @@
+---
+layout: page
+title: Videos
+---
+  <div class="grid videos">
+    {% for v in site.data.videos %}
+    <figure>
+      <div class="video">
+        <a href="https://www.youtube.com/watch?v={{ v.id }}" data-video="{{ v.id }}" aria-label="Play {{ v.title | escape }}">
+          <img src="https://i.ytimg.com/vi/{{ v.id }}/sddefault.jpg" alt="" loading="lazy"><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <figcaption>{{ v.title | escape }}{% if v.event %}<span>{{ v.event | escape }}</span>{% endif %}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>

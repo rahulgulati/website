@@ -5,7 +5,7 @@ Personal site, built by GitHub Pages (Jekyll). Empty sections stay hidden.
 | To change | Edit |
 | --- | --- |
 | Tagline, intro, photo, resume path, contact form key | `_config.yml` |
-| Work history | `_data/work.yml` |
+| Resume page | `_data/work.yml`, `_data/education.yml` |
 | Product launches | `_data/launches.yml` |
 | YouTube videos | `_data/videos.yml` |
 | Social profile links | `_data/social.yml` |
@@ -17,5 +17,5 @@ A post starts with:
     ---
     title: My post
     image: /assets/posts/cover.jpg   # optional
-    featured: 1                      # optional, 1 to 4: shows on the home page with its cover
+    featured: 1                      # optional, 1 to 4: shows at the top of the blog with its cover
     ---

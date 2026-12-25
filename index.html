@@ -6,12 +6,9 @@ image: /assets/rahul-gulati.jpg
   <div class="who">
     <h1>{{ site.title | replace: " ", "<br>" }}</h1>
     {% if site.tagline != "" %}<p class="tagline">{{ site.tagline }}</p>{% endif %}
-    {% if site.resume != "" or site.web3forms_key != "" %}
-    <p class="actions">
-      {% if site.resume != "" %}<a class="button" href="{{ site.resume | relative_url }}" download>Download my resume</a>{% endif %}
-      {% if site.web3forms_key != "" %}<a class="button line" href="#contact">Contact me</a>{% endif %}
-    </p>
-    {% endif %}
+    <nav class="actions" aria-label="Main">
+      {% include buttons.html %}
+    </nav>
   </div>
   {% assign featured = site.posts | where_exp: "p", "p.featured" | sort: "featured" %}
   {% assign big = site.photo %}{% if big == "" %}{% assign big = featured[1].image %}{% endif %}
@@ -23,17 +20,6 @@ image: /assets/rahul-gulati.jpg
 
 {% if site.about != "" %}
 <section class="wrap about">{{ site.about | markdownify }}</section>
-{% endif %}
-
-{% if site.data.work.size > 0 %}
-<section id="work" class="wrap">
-  <h2>Work</h2>
-  <ol class="work">
-    {% for w in site.data.work %}
-    <li><p class="years">{{ w.years }}</p><div><h3>{{ w.role }}, {{ w.company }}</h3><p>{{ w.summary }}</p></div></li>
-    {% endfor %}
-  </ol>
-</section>
 {% endif %}
 
 {% if site.data.launches.size > 0 %}
@@ -52,24 +38,6 @@ image: /assets/rahul-gulati.jpg
 </section>
 {% endif %}
 
-{% if site.data.videos.size > 0 %}
-<section id="videos" class="wrap">
-  <h2>Videos</h2>
-  <div class="grid videos">
-    {% for v in site.data.videos %}
-    <figure>
-      <div class="video">
-        <a href="https://www.youtube.com/watch?v={{ v.id }}" data-video="{{ v.id }}" aria-label="Play {{ v.title | escape }}">
-          <img src="https://i.ytimg.com/vi/{{ v.id }}/sddefault.jpg" alt="" loading="lazy"><span aria-hidden="true"></span>
-        </a>
-      </div>
-      <figcaption>{{ v.title | escape }}{% if v.event %}<span>{{ v.event | escape }}</span>{% endif %}</figcaption>
-    </figure>
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
-
 {% if site.data.embeds.size > 0 %}
 <section id="social" class="wrap">
   <h2>Social posts</h2>
@@ -78,22 +46,6 @@ image: /assets/rahul-gulati.jpg
     <iframe src="{{ e.src }}" title="{{ e.title | escape }}" height="{{ e.height | default: 500 }}" loading="lazy" allowfullscreen></iframe>
     {% endfor %}
   </div>
-</section>
-{% endif %}
-
-{% if site.posts.size > 0 %}
-<section id="writing" class="wrap">
-  <h2>Writing</h2>
-  {% if featured.size > 0 %}
-  <div class="covers">
-    {% for p in featured limit: 4 %}
-    <a href="{{ p.url | relative_url }}"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"><h3>{{ p.title }}</h3></a>
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% assign others = site.posts | where_exp: "p", "p.featured == nil" | slice: 0, 6 %}
-  {% include posts.html posts=others %}
-  <p><a class="more" href="{{ '/writing/' | relative_url }}">All {{ site.posts.size }} posts</a></p>
 </section>
 {% endif %}
 
@@ -120,4 +72,3 @@ image: /assets/rahul-gulati.jpg
 </section>
 <script src="https://web3forms.com/client/script.js" async defer></script>
 {% endif %}
-<script src="{{ '/assets/site.js' | relative_url }}" defer></script>

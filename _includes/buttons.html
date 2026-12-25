@@ -1,0 +1,6 @@
+{% comment %} Main page buttons. The footer copy skips the page you are already on. {% endcomment %}
+{% unless include.footer and page.url == "/" %}<a class="button{% if include.footer %} line{% endif %}" href="{{ '/#launches' | relative_url }}"><span aria-hidden="true">🚀</span> What I shipped</a>{% endunless %}
+{% unless page.url == "/resume/" %}<a class="button line" href="{{ '/resume/' | relative_url }}"><span aria-hidden="true">📄</span> Resume</a>{% endunless %}
+{% unless page.url == "/videos/" %}<a class="button line" href="{{ '/videos/' | relative_url }}"><span aria-hidden="true">🎬</span> Videos</a>{% endunless %}
+{% unless page.url == "/writing/" %}<a class="button line" href="{{ '/writing/' | relative_url }}"><span aria-hidden="true">✍️</span> Blog</a>{% endunless %}
+{% if site.web3forms_key != "" %}<a class="button line" href="{{ '/#contact' | relative_url }}"><span aria-hidden="true">👋</span> Contact</a>{% endif %}

@@ -132,3 +132,46 @@ main:has(.next) + footer { margin-top:0; border:0; }
 .shipped h3 { font-size:clamp(1.5rem,2.2vw,1.875rem); margin:1.25rem 0 1rem; }
 .shipped p { margin:0 0 2rem; }
 .shipped strong { margin-top:auto; }
+.download { margin:0 0 2.5rem; }
+.download .button { background:var(--purple); border-color:var(--purple); color:var(--black); }
+.download .button:hover { background:var(--ink); border-color:var(--ink); color:var(--paper); }
+.sub { font-size:clamp(1.75rem,3vw,2.5rem); margin:4rem 0 1.5rem; }
+.links { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 2rem; }
+.social { display:flex; gap:.25rem; margin-right:-.6rem; }
+.social a { padding:.6rem; line-height:0; }
+.social a:hover { background:var(--black); color:var(--purple); }
+.social svg { width:1.5rem; height:1.5rem; fill:currentColor; }
+.print-only { display:none; }
+@media (max-width:40rem) {
+  .links { display:contents; }
+  .bar .social { order:1; }
+  .bar nav { order:2; width:100%; gap:.25rem 1.25rem; }
+}
+
+@media (min-width:48.01rem) and (max-width:68rem) { .actions { max-width:41vw; } }
+
+.actions .button span { margin-right:.25em; }
+@media (max-width:30rem) { .actions .button { padding:.8rem 1rem; } }
+footer .actions { width:100%; max-width:none; gap:.75rem; margin:0; padding:clamp(1rem,3vw,2rem) 0 clamp(2rem,4vw,3rem); }
+footer .button.line { background:transparent; border-color:var(--ink); color:var(--ink); }
+footer .button.line:hover { background:var(--purple); border-color:var(--purple); color:var(--black); }
+
+/* The resume PDF is this site's resume page, printed on A4. */
+@page { size:A4; margin:16mm 17mm; }
+@media print {
+  :root { --paper:#fff; --ink:#110d18; --soft:#5d566b; --line:#d6d1e0; }
+  body { font-size:9.75pt; line-height:1.45; }
+  .bar,footer,.download,.band { display:none; }
+  .print-only { display:block; }
+  .print-only h1 { font-size:26pt; }
+  .print-only p { margin:.35rem 0 0; }
+  .print-only .lead { font-size:12pt; font-weight:600; }
+  .print-only a { text-decoration:none; }
+  .wrap,.band + .wrap { padding:0; }
+  .sub { font-size:14pt; margin:1.1rem 0 .5rem; }
+  .work li { padding:.55rem 0; border-top-width:1px; grid-template-columns:6rem 1fr; gap:0 1rem; break-inside:avoid; }
+  .work h3 { font-size:11pt; }
+  .work p { margin:.2rem 0 0; max-width:none; }
+  .short li { padding:.35rem 0; }
+  .short h3 { font-size:9.75pt; font-stretch:100%; font-weight:600; letter-spacing:0; text-wrap:wrap; line-height:1.45; }
+}

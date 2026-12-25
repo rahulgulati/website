@@ -14,23 +14,32 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
     <a class="mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">/rg/</a>
-    <nav aria-label="Main">
-      {% if site.data.work.size > 0 %}<a href="{{ '/#work' | relative_url }}">Work</a>{% endif %}
-      {% if site.data.launches.size > 0 %}<a href="{{ '/#launches' | relative_url }}">Launches</a>{% endif %}
-      {% if site.data.videos.size > 0 %}<a href="{{ '/#videos' | relative_url }}">Videos</a>{% endif %}
-      {% if site.posts.size > 0 %}<a href="{{ '/writing/' | relative_url }}">Writing</a>{% endif %}
-      {% if site.web3forms_key != "" %}<a href="{{ '/#contact' | relative_url }}">Contact</a>{% endif %}
-    </nav>
+    <div class="links">
+      {% unless page.url == "/" %}
+      <nav aria-label="Main">
+        <a href="{{ '/#launches' | relative_url }}">Shipped</a>
+        <a href="{{ '/resume/' | relative_url }}">Resume</a>
+        <a href="{{ '/videos/' | relative_url }}">Videos</a>
+        <a href="{{ '/writing/' | relative_url }}">Blog</a>
+      </nav>
+      {% endunless %}
+      <div class="social">
+        {% for s in site.data.social %}<a href="{{ s.url }}" rel="me noopener" aria-label="{{ s.name }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ s.icon }}"/></svg></a>{% endfor %}
+      </div>
+    </div>
   </header>
   <main id="main">
 {{ content }}
   </main>
   <footer>
+    <nav class="actions" aria-label="More pages">
+      {% include buttons.html footer=true %}
+    </nav>
     <p>{{ site.title }}</p>
     <nav aria-label="Profiles">
       {% for s in site.data.social %}<a href="{{ s.url }}" rel="me noopener">{{ s.name }}</a>{% endfor %}
-      {% if site.resume != "" %}<a href="{{ site.resume | relative_url }}" download>Resume</a>{% endif %}
     </nav>
   </footer>
+  <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
 </body>
 </html>

@@ -1,7 +1,15 @@
 ---
 layout: page
-title: Writing
+title: Blog
 ---
+{% assign featured = site.posts | where_exp: "p", "p.featured" | sort: "featured" %}
+  {% if featured.size > 0 %}
+  <div class="covers">
+    {% for p in featured limit: 4 %}
+    <a href="{{ p.url | relative_url }}"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"><h3>{{ p.title }}</h3></a>
+    {% endfor %}
+  </div>
+  {% endif %}
 {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
 {% for y in years %}
 <section class="year">
