@@ -23,9 +23,7 @@
         <a href="{{ '/writing/' | relative_url }}">Blog</a>
       </nav>
       {% endunless %}
-      <div class="social">
-        {% for s in site.data.social %}<a href="{{ s.url }}" rel="me noopener" aria-label="{{ s.name }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ s.icon }}"/></svg></a>{% endfor %}
-      </div>
+      <div class="social">{% include social.html %}</div>
     </div>
   </header>
   <main id="main">
@@ -36,9 +34,7 @@
       {% include buttons.html footer=true %}
     </nav>
     <p>{{ site.title }}</p>
-    <nav aria-label="Profiles">
-      {% for s in site.data.social %}<a href="{{ s.url }}" rel="me noopener">{{ s.name }}</a>{% endfor %}
-    </nav>
+    <nav class="social" aria-label="Profiles">{% include social.html %}</nav>
   </footer>
   <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
 </body>
