@@ -36,6 +36,22 @@ image: /assets/rahul-gulati.jpg
 </section>
 {% endif %}
 
+{% if site.data.launches.size > 0 %}
+<section id="launches" class="wrap">
+  <h2 id="launches-title">What I shipped at AWS</h2>
+  <div class="shipped" role="region" aria-labelledby="launches-title" tabindex="0">
+    {% for l in site.data.launches %}
+    <a href="{{ l.url }}">
+      <time datetime="{{ l.date | date: '%Y-%m-%d' }}">{{ l.date | date: "%b %Y" }}</time>
+      <h3>{{ l.title }}</h3>
+      <p>{{ l.summary }}</p>
+      <strong>{{ l.product }}</strong>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 {% if site.data.videos.size > 0 %}
 <section id="videos" class="wrap">
   <h2>Videos</h2>

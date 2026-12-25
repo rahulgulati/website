@@ -16,6 +16,7 @@
     <a class="mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">/rg/</a>
     <nav aria-label="Main">
       {% if site.data.work.size > 0 %}<a href="{{ '/#work' | relative_url }}">Work</a>{% endif %}
+      {% if site.data.launches.size > 0 %}<a href="{{ '/#launches' | relative_url }}">Launches</a>{% endif %}
       {% if site.data.videos.size > 0 %}<a href="{{ '/#videos' | relative_url }}">Videos</a>{% endif %}
       {% if site.posts.size > 0 %}<a href="{{ '/writing/' | relative_url }}">Writing</a>{% endif %}
       {% if site.web3forms_key != "" %}<a href="{{ '/#contact' | relative_url }}">Contact</a>{% endif %}

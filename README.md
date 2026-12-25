@@ -6,6 +6,7 @@ Personal site, built by GitHub Pages (Jekyll). Empty sections stay hidden.
 | --- | --- |
 | Tagline, intro, photo, resume path, contact form key | `_config.yml` |
 | Work history | `_data/work.yml` |
+| Product launches | `_data/launches.yml` |
 | YouTube videos | `_data/videos.yml` |
 | Social profile links | `_data/social.yml` |
 | Embedded social posts | `_data/embeds.yml` |

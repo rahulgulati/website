@@ -1,5 +1,5 @@
 <ul class="posts">
   {% for post in include.posts %}
-  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
+  <li><span><a href="{% if post.redirect_to %}{{ post.redirect_to }}{% else %}{{ post.url | relative_url }}{% endif %}">{{ post.title }}</a>{% if post.source %} <small>{{ post.source }}</small>{% endif %}</span> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
   {% endfor %}
 </ul>

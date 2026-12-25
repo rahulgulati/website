@@ -1,0 +1,17 @@
+# "What I shipped at AWS" cards. Newest first. The row scrolls sideways once
+# there are more cards than fit. Links go to the AWS What's New posts.
+- product: AWS CodeBuild
+  title: Lambda MicroVM compute
+  date: 2026-12-14
+  summary: Every build gets its own isolated MicroVM, with fast startup, Docker support and up to 8 hours to run.
+  url: https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/
+- product: Amazon Bedrock AgentCore
+  title: Nested virtualization for runtime instances
+  date: 2026-11-19
+  summary: Agents can run their own virtual machines and emulators inside a session, such as Android emulators for testing mobile apps.
+  url: https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-nested-virtualization/
+- product: Amazon Bedrock AgentCore
+  title: Runtime instances, generally available
+  date: 2026-08-06
+  summary: Run agents on your own EC2 instances, GPUs included, for sessions of up to 14 days, without managing the infrastructure.
+  url: https://aws.amazon.com/about-aws/whats-new/2026/08/aws-bedrock-agentcore-runtime-instances-generally-available/

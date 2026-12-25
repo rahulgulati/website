@@ -123,3 +123,12 @@ main:has(.next) + footer { margin-top:0; border:0; }
 .year { display:grid; grid-template-columns:minmax(7rem,1fr) 3fr; gap:0 2rem; margin-bottom:2rem; }
 .year h2 { font-size:clamp(1.75rem,3vw,2.5rem); margin:.75rem 0 1rem; }
 @media (max-width:48rem) { .year { grid-template-columns:1fr; } }
+.posts small { font-size:.875rem; font-weight:400; color:var(--soft); white-space:nowrap; margin-left:.35rem; }
+.shipped { display:flex; gap:1rem; margin-right:calc(var(--edge) * -1); padding:0 var(--edge) 1.25rem 0; overflow-x:auto; scroll-snap-type:x proximity; scrollbar-color:var(--purple) transparent; }
+.shipped a { flex:1 0 min(80vw,23rem); max-width:34rem; min-height:22rem; display:flex; flex-direction:column; padding:1.5rem; background:var(--purple); color:var(--black); text-decoration:none; scroll-snap-align:start; }
+.shipped a:hover { background:var(--black); color:#f4f0fb; box-shadow:inset 0 0 0 2px var(--purple); }
+.shipped a:focus-visible { outline-color:var(--ink); outline-offset:-6px; }
+.shipped time { font-weight:600; }
+.shipped h3 { font-size:clamp(1.5rem,2.2vw,1.875rem); margin:1.25rem 0 1rem; }
+.shipped p { margin:0 0 2rem; }
+.shipped strong { margin-top:auto; }
