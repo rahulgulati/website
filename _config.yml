@@ -1,0 +1,24 @@
+# ---- Edit these ----
+title: Rahul Gulati
+tagline: ""            # one line under your name
+description: ""        # used by search engines and link previews
+about: ""              # short intro paragraph; Markdown allowed
+
+# Optional portrait, e.g. /assets/me.jpg. Fills the large slash on the home page.
+photo: ""
+
+# Put your PDF in assets/ and set the path, e.g. /assets/resume.pdf
+resume: ""
+
+# Free key from https://web3forms.com. It is meant to be public.
+web3forms_key: ""
+
+# ---- Leave these alone ----
+# url and baseurl are deliberately unset: GitHub Pages fills them in,
+# and updates them when the custom domain is added.
+permalink: /writing/:title/
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed, jekyll-redirect-from]
+exclude: [README.md, vendor, Gemfile, Gemfile.lock]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

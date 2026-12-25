@@ -1,0 +1,40 @@
+---
+title: "Apple, Please Fix The Bluetooth Experience on iOS."
+date: 2015-01-09 07:55:41 +0000
+image: /assets/posts/1-OKm1z-6en1xmuiabZwP6rg.png
+redirect_from: /apple-please-fix-the-bluetooth-experience-on-ios-e84791798cda
+---
+<p>One of the things I noticed while working on the UX and design of an iBeacon-enabled app is how cumbersome Apple’s permissions experience is. To give you some context on what the app does: it needs to find nearby beacons and trigger notifications on the basis of proximity, dwell time etc.</p>
+<figure><img alt="" src="{{ '/assets/posts/1-OKm1z-6en1xmuiabZwP6rg.png' | relative_url }}" loading="lazy" /></figure>
+<p>The usual dance routine for an app that wants to interact with BLE devices is as follows:</p>
+<p>1) The app asks the user for a permission to turn on Bluetooth access.</p>
+<figure><img alt="" src="{{ '/assets/posts/0-czhGxJYDPK1YzYaU.png' | relative_url }}" loading="lazy" /></figure>
+<p>2) The user is taken to the Settings app to enable Bluetooth access.</p>
+<figure><img alt="" src="{{ '/assets/posts/0-4DHIknthHzrXgDly.png' | relative_url }}" loading="lazy" /></figure>
+<p>3) User may grant access by swiping the switch.</p>
+<figure><img alt="" src="{{ '/assets/posts/0-PwJ00E46Gf7Brh7C.png' | relative_url }}" loading="lazy" /></figure>
+<p>4) User (<em>hopefully</em>) returns to the app and continues to engages with it.</p>
+<p>Though I’m all for explicitly granting permission to third-party apps for accessing Bluetooth controls, but I find the current experience broken on many accounts such as:</p>
+<p>1) Too many steps involved for simply turning on a switch and thus granting permission.</p>
+<p>2) Each step that brings a user out of the app is a potential drop-off point. Not to forget that these users may loose the context of using the app altogether.</p>
+<p>3) Unlike Location Services that can be differently configured for different apps, Bluetooth setting is just a switch that enables/disables communication between apps and BLE devices.</p>
+<p>4) Unlike social apps that bring users back to the requesting app (after users have granted/denied permissions), apps that require Bluetooth access leave users in lurch — the current flow is not yet beaten to shape.</p>
+<p>5) It has a negative impact on Beacon-enabled apps because users cannot start interacting until they have granted permissions.</p>
+<p>Having said that if Apple permits more freedom to its developers, there are chances of coming up with a quicker and a better workaround. Though hoping this is similar to someone asking Steve Jobs circa 2010 <a href="http://www.businessinsider.in/Theres-One-Big-Thing-About-The-iPhone-Where-Steve-Jobs-Turned-Out-To-Be-Completely-Wrong/articleshow/42356853.cms">why Apple does not make bigger iPhones</a>.</p>
+<h2><strong>Alternative #1: Control Center</strong></h2>
+<p><em>Control Center is a great way to change settings and helps avoid the need to switch over to the Settings app. Here’s how it may work:</em></p>
+<p>1) The app asks the user for a permission to turn on Bluetooth access.</p>
+<figure><img alt="" src="{{ '/assets/posts/0-316LNfvtvdnhKNG7.png' | relative_url }}" loading="lazy" /></figure>
+<p>2) Control Center pops up and the user taps the Bluetooth icon.</p>
+<figure><img alt="Control Center" src="{{ '/assets/posts/0-QP7RzucHXViuQrwZ.png' | relative_url }}" loading="lazy" /></figure>
+<p>3) Post-tapping the icon, the popup is dismissed and the user continues engaging with the app.</p>
+<p><em>This approach works well because the context isn’t lost and it works even when the device is locked.</em></p>
+<figure><img alt="Control Center inside Settings" src="{{ '/assets/posts/0-yfGn9vDfgL9--6jE.jpg' | relative_url }}" loading="lazy" /></figure>
+<p>And guess what? Apple does allow you (as a user) to do so through Accessibility / Reachability.</p>
+<figure><img alt="Accessibility" src="{{ '/assets/posts/0-LNDK2eiux56hON7D.jpg' | relative_url }}" loading="lazy" /></figure>
+<h2><strong>Alternative #2: Touch ID</strong></h2>
+<p><em>Well, if Apple thinks my Touch ID is secure enough to purchase stuff on iTunes / App Store / brick and mortar stores and unlock my phone, why can’t I use it for turning on Bluetooth?</em></p>
+<figure><img alt="Touch ID" src="{{ '/assets/posts/0-Z30id9iO1-44QxYd.jpg' | relative_url }}" loading="lazy" /></figure>
+<p><strong>Considering UX is one of the challenges that Apple is facing towards building mass adoption for iBeacons, I hope someone inside Apple figures this out and builds a smoother and an elegant experience (something for which Apple has always been known).</strong></p>
+<p>If you enjoyed reading this story, do recommend it to others by hitting the star icon below.</p>
+<figure><img alt="" src="{{ '/assets/posts/1-5PsLTWwMWl5F1i2WZH0puQ.gif' | relative_url }}" loading="lazy" /></figure>

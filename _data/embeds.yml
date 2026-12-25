@@ -1,0 +1,5 @@
+# Individual social posts to embed. Use the iframe "src" from the site's
+# own Embed option (LinkedIn: post menu > Embed this post).
+# - title: What the post is about
+#   src: https://www.linkedin.com/embed/feed/update/urn:li:share:...
+#   height: 500

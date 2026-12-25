@@ -1,0 +1,89 @@
+---
+title: "Designing a Usable Dashboard"
+date: 2016-11-05 12:59:54 +0000
+image: /assets/posts/1-2-be9Q6y2rwG63DnLEB3HA.png
+redirect_from: /designing-a-usable-dashboard-896f50636841
+---
+<blockquote>A Product Manager’s Guide to Quick and Effective Design.</blockquote>
+<figure><img alt="" src="{{ '/assets/posts/1-2-be9Q6y2rwG63DnLEB3HA.png' | relative_url }}" loading="lazy" /><figcaption>Bootstrap Dashboard</figcaption></figure>
+<p>A dashboard, in many ways, is like the screen of a digital device — there are numerous activities that happen underneath the surface, but as users we are unaware of such activities and simply believe what we see.</p>
+<figure><img alt="" src="{{ '/assets/posts/1-dWGF6rJpc2gW3mOXUaga8w.jpg' | relative_url }}" loading="lazy" /></figure>
+<p><em>Who knows or even cares how many system calls does it take to show the battery status on a screen? But the moment battery sign turns red, we quickly understand that if ignored for too long, the device will soon be unusable. Over time we start relying on system design.</em></p>
+<p>When it comes to a B2B SaaS product, the dashboard is its lifeline as it is the primary interface that customers interact with. While a dashboard encapsulates the complexity of the underlying system, its success lies in how meaningfully it communicates KPIs to users, how reliable it is as a source of information and how it makes its customer’s work hours productive .</p>
+<figure><img alt="" src="{{ '/assets/posts/1-D1foLarvtZcfoLvJqXNxww.png' | relative_url }}" loading="lazy" /><figcaption><a href="https://www.useronboard.com/imgs/posts/useronboard-supermario-2.png">UserOnboard</a></figcaption></figure>
+<p>In this post, I’d like to share how as a scrappy product manager with limited access to dedicated designers you can apply <a href="https://www.nngroup.com/articles/ten-usability-heuristics/"><strong>Jakob Nielsen’s 10 Usability Heuristics</strong></a> to assess your SaaS product’s dashboard design. For the unacquainted, Jakob Nielsen is often called <em>‘the guru of Web page usability’</em> and his design principles are as relevant as they were when published over 20 years ago.</p>
+<p>So what’s a heuristic? Simply put, a <em>heuristic</em> is a rule of thumb, or as Daniel Kahneman says, <em>“a simple procedure that helps find adequate, though often imperfect, answers to difficult questions”</em>.</p>
+<p>Let’s dive in to see what these 10 heuristics are and how various dashboards adopt them.</p>
+<h2><strong>1. Visibility of system status</strong></h2>
+<blockquote><strong>The system should always keep users informed about what is going on, through appropriate feedback within reasonable time.</strong></blockquote>
+<p>In the context of dashboards, information that matters most to the users should be displayed upfront. Depending on the kind of customer segment your product serves, information presented maybe — <strong>numerical</strong>, helping users visualise key metrics that they frequently track through charts, or <strong>textual</strong>, through summary cards.</p>
+<p><em>Since storeowners mainly use Shopify to sell physical products online — the dashboard informs storeowners how their business is performing by displaying sales, orders and payout numbers as soon as they log in.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-kAyWuaERNgIwYeRtxlrCRw.jpg' | relative_url }}" loading="lazy" /><figcaption>Shopify</figcaption></figure>
+<p><em>Basecamp’s homepage gives users an overview of different teams and projects through summary cards that include a title, short description and list of team members. These cards in turn serve as entry points to different sections of the website.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-0Mf3WZH6a8gVawjVmcYrqQ.png' | relative_url }}" loading="lazy" /><figcaption>Basecamp</figcaption></figure>
+<h2>2. <strong>Match between system and the real world</strong></h2>
+<blockquote><strong>The system should speak the users’ language, with words, phrases and concepts familiar to the user, rather than system-oriented terms. Follow real-world conventions, making information appear in a natural and logical order.</strong></blockquote>
+<p><em>Hubspot speaks with its core audience of marketers through words such as </em><strong><em>visits</em></strong><em>, </em><strong><em>contacts</em></strong><em>, </em><strong><em>customers</em></strong><em>, </em><strong><em>landing pages, conversion, views, submissions</em></strong><em> that makes the dashboard easy to relate to.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-Iy64No7ECLvbElQHVkfN-A.png' | relative_url }}" loading="lazy" /><figcaption>Hubspot</figcaption></figure>
+<p><em>Localytics, another marketing automation product, uses phrases like </em><strong><em>lifetime value, average revenue per user, purchase frequency, growth, paid users</em></strong><em> that marketers use everyday.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-x-wES8M-F3uame8IlvLDUg.jpg' | relative_url }}" loading="lazy" /><figcaption>Localytics</figcaption></figure>
+<h2>3. <strong>User control and freedom</strong></h2>
+<blockquote><strong>Users often choose system functions by mistake and will need a clearly marked “emergency exit” to leave the unwanted state without having to go through an extended dialogue. Support undo and redo.</strong></blockquote>
+<p><em>Mailchimp users can leave the template creation workflow by clicking on the clearly marked ‘Save and Exit’ button. Additionally, users can ‘Save &amp; Close’ separate components of the template such as boxed test, image card; view last saved timestamp as well as undo, redo changes.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-ZC1z1jzj2beFHZqvOSHLdg.png' | relative_url }}" loading="lazy" /><figcaption>Mailchimp</figcaption></figure>
+<p><em>Freshbooks users can return to the dashboard either by cancelling or saving and exiting the current task of generating a new invoice. The buttons’ size, style, label and placement make them easy to follow.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-wQNH3JH-NE60L1IEIVYfBg.png' | relative_url }}" loading="lazy" /><figcaption>Freshbooks</figcaption></figure>
+<h2>4. <strong>Consistency and standards</strong></h2>
+<blockquote><strong>Users should not have to wonder whether different words, situations, or actions mean the same thing. Follow platform conventions.</strong></blockquote>
+<p>The more time users spend on a platform the stronger their mental model becomes. This heuristic has become more challenging to apply since the number of platforms have grown over last few years.</p>
+<p>There are 2 sides to this heuristic —</p>
+<p><strong>(1.) A product’s dashboard needs to be consistent implicitly, i.e., irrespective of the platform that the customers use to interact with the product, the interface, words, and actions must look familiar.</strong></p>
+<p><em>BlueJeans, an enterprise video communication platform, shows users three standard call-to-action buttons (‘Schedule Meeting’, ‘Join a Meeting’, ‘Start My Meeting’) consistently on different platforms — be it web, desktop, or mobile. As a user there’s a sense of familiarity that gets triggered when you see the interface — the number of call-to-action buttons and their names are always the same.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-IfDkwb09JUOzhloTvEMTjQ.png' | relative_url }}" loading="lazy" /><figcaption>Bluejeans</figcaption></figure>
+<p><strong>(2.) Wherever applicable, the dashboard design should stick to the underlying platform’s design guidelines.</strong></p>
+<p><em>On both Android and iOS, Buffer offers the same functionality, but different UI as both the apps follow the underlying platform’s design guidelines. On Android, you will see components like hamburger and overflow menu, cards, floating action button, etc. while on iOS, you will see tab bars, navigation bars, pickers, etc.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-JnTzaTSNzion4vxPban-YA.png' | relative_url }}" loading="lazy" /><figcaption>Buffer</figcaption></figure>
+<h2><strong>5. Error prevention</strong></h2>
+<blockquote><strong>Even better than good error messages is a careful design which prevents a problem from occurring in the first place. Either eliminate error-prone conditions or check for them and present users with a confirmation option before they commit to the action.</strong></blockquote>
+<p>Of course, basics such as form validations, input type and range checks, error messages and help texts work well, but how about pre-empting certain scenarios when users are likely to make mistakes? Being proactive in design approach saves users from frustrating experiences and reflects the designer’s empathy for her users.</p>
+<p><em>JIRA makes it mandatory to select an ‘Assignee’ for an issue to be created successfully. As often happens, while adding issues in bulk, one doesn’t know beforehand as to who exactly will be fixing the issue. JIRA helps users by offering </em><strong><em>good defaults</em></strong><em> of two kinds — a. automatically assigning an issue, usually to the administrator or board owner or current user, b. offering a link called ‘Assign to me’ that assigns tasks to the reporter of the issue.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-5MCSvxIEu4ogD-4bsYdTFQ.png' | relative_url }}" loading="lazy" /><figcaption>JIRA</figcaption></figure>
+<p><em>Slack displays a warning message whenever a user tries to make an announcement to 5 or more team members. The warning prevents an announcement to happen mistakenly by seeking user’s confirmation.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-hdShpedQ4MvUFyUyWabvCg.png' | relative_url }}" loading="lazy" /><figcaption>Slack</figcaption></figure>
+<h2>6. <strong>Recognition rather than recall</strong></h2>
+<blockquote><strong>Minimise the user’s memory load by making objects, actions, and options visible. The user should not have to remember information from one part of the dialogue to another. Instructions for use of the system should be visible or easily retrievable whenever appropriate.</strong></blockquote>
+<figure><img alt="" src="{{ '/assets/posts/1-suU8Ad7wGBZZBlWd5EyJTw.png' | relative_url }}" loading="lazy" /><figcaption>Google Docs — Font Drop-down</figcaption></figure>
+<p>The classic illustration of this heuristic is the font drop-down commonly seen in text editors. Cognitively, it’s much easier to <strong>recognise</strong> how a font looks like when its name is styled rather than <strong>recalling</strong> it just from the font name.</p>
+<p>Such visual cues go a long way in reducing the mental effort required to retrieve information for completing tasks.</p>
+<p><em>When it comes to dashboards, JIRA promotes recognition over recall by showing a feed of issues assigned to a user on the System Dashboard. This helps users quickly navigate to relevant issues rather than spend time and effort applying filters to find issues.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-wuaePPA5OASdQpaBh-tkJA.png' | relative_url }}" loading="lazy" /><figcaption>JIRA</figcaption></figure>
+<p><em>Instead of making users recall changes made to cards and boards, Trello displays a log of changes in the Activity feed that help users recognise changes easily.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-0zyMT5CZq3oPwDpmFHI0bA.png' | relative_url }}" loading="lazy" /><figcaption>Trello</figcaption></figure>
+<h2>7. <strong>Flexibility and efficiency of use</strong></h2>
+<blockquote><strong>Accelerators — unseen by the novice user — may often speed up the interaction for the expert user such that the system can cater to both inexperienced and experienced users. Allow users to tailor frequent actions.</strong></blockquote>
+<p>Accelerators are advanced features such as keyboard shortcuts that help expert or power users of a product get more done in less time. Note that expert users do not get access to an additional functionality, but just another interaction experience that makes them more productive while using the same functionality.</p>
+<p><em>UXPin helps expert users become more efficient through keyboard shortcuts that are visible when a user hovers the cursor on a button.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-j7YTa-QbFztR7HMK6NTulA.png' | relative_url }}" loading="lazy" /><figcaption>UXPin</figcaption></figure>
+<p><em>Expert users who use Meetup regularly and rely heavily on personal calendars can sync meet-ups with various services such Google Calendar, iCal, while novice users can view upcoming meet-ups from the dashboard’s calendar widget.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-JeC8PeyG-rUkeW6gyMNQqg.png' | relative_url }}" loading="lazy" /><figcaption>Meetup</figcaption></figure>
+<h2>8. Aesthetic and minimalist design</h2>
+<blockquote><strong>Dialogues should not contain information which is irrelevant or rarely needed. Every extra unit of information in a dialogue competes with the relevant units of information and diminishes their relative visibility.</strong></blockquote>
+<p><em>Mailchimp’s email template section contains just enough information for a user to select a template — users can distinguish between various templates by looking at names and wireframes. The design is minimal with grayscale colour tone, ample white space, and a visual hierarchy that is easy to perceive.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-n83gSgTFhP33T4QRvK5GRg.png' | relative_url }}" loading="lazy" /><figcaption>Mailchimp</figcaption></figure>
+<p><em>SoundCloud’s Stats page offers artists a wealth of information that can be clearly discerned as it is well-structured through interactive chart, lists, key colour and whitespace.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-IpwUpWkTG7EHpI0BKoQffg.gif' | relative_url }}" loading="lazy" /><figcaption>SoundCloud</figcaption></figure>
+<h2>9. <strong>Help users recognise, diagnose, and recover from errors</strong></h2>
+<blockquote><strong>Error messages should be expressed in plain language (no codes), precisely indicate the problem, and constructively suggest a solution.</strong></blockquote>
+<p><em>While trying to integrate Trello with Slack, if a user doesn’t belong to a team, an error message is shown that is written in plain language, describes what the problem is and offers a solution.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-sdSh1ZhBL5LvqvEKS41Hog.png' | relative_url }}" loading="lazy" /><figcaption>Trello</figcaption></figure>
+<p><em>If disconnected from the server, instead of showing an error code, Asana overlays the screen, which makes it inactive and displays a bright popup message that informs users about the error that occurred, how Asana is recovering from that error and a link to find more details about possible causes.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-paREP31vAHVF1F2zukYnkw.png' | relative_url }}" loading="lazy" /><figcaption>Asana</figcaption></figure>
+<h2>10. <strong>Help and documentation</strong></h2>
+<blockquote><strong>Even though it is better if the system can be used without documentation, it may be necessary to provide help and documentation. Any such information should be easy to search, focused on the user’s task, list concrete steps to be carried out, and not be too large.</strong></blockquote>
+<p><em>Wordpress Help widget is available across all pages — it’s easy to find, related to the section the user is currently on, brief and can be collapsed or expanded as required.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1--8dDdQBDA8cygTKNGmhYPw.png' | relative_url }}" loading="lazy" /><figcaption>WordPress</figcaption></figure>
+<p><em>Mixpanel shows short, useful and relevant help messages when users start filling up text fields.</em></p>
+<figure><img alt="" src="{{ '/assets/posts/1-LAlEStIBBOqFE-FeavUrsQ.png' | relative_url }}" loading="lazy" /><figcaption>Mixpanel</figcaption></figure>
+<p><strong>What are your favourite dashboard references and how well do you think they adopt any of the heuristics mentioned above?</strong></p>
+<p>If you enjoyed reading this story, do recommend the story to others by hitting the star icon below.</p>
+<figure><img alt="" src="{{ '/assets/posts/1--ak2V-zRBFaDLm31TQPbww.gif' | relative_url }}" loading="lazy" /></figure>

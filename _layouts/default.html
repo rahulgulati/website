@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preload" href="{{ '/assets/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {% seo %}
+  {% feed_meta %}
+  <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">/rg/</a>
+    <nav aria-label="Main">
+      {% if site.data.work.size > 0 %}<a href="{{ '/#work' | relative_url }}">Work</a>{% endif %}
+      {% if site.data.videos.size > 0 %}<a href="{{ '/#videos' | relative_url }}">Videos</a>{% endif %}
+      {% if site.posts.size > 0 %}<a href="{{ '/writing/' | relative_url }}">Writing</a>{% endif %}
+      {% if site.web3forms_key != "" %}<a href="{{ '/#contact' | relative_url }}">Contact</a>{% endif %}
+    </nav>
+  </header>
+  <main id="main">
+{{ content }}
+  </main>
+  <footer>
+    <p>{{ site.title }}</p>
+    <nav aria-label="Profiles">
+      {% for s in site.data.social %}<a href="{{ s.url }}" rel="me noopener">{{ s.name }}</a>{% endfor %}
+      {% if site.resume != "" %}<a href="{{ site.resume | relative_url }}" download>Resume</a>{% endif %}
+    </nav>
+  </footer>
+</body>
+</html>
