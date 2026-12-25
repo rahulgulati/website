@@ -44,10 +44,10 @@ image: /assets/rahul-gulati.jpg
     <figure>
       <div class="video">
         <a href="https://www.youtube.com/watch?v={{ v.id }}" data-video="{{ v.id }}" aria-label="Play {{ v.title | escape }}">
-          <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true"></span>
+          <img src="https://i.ytimg.com/vi/{{ v.id }}/sddefault.jpg" alt="" loading="lazy"><span aria-hidden="true"></span>
         </a>
       </div>
-      <figcaption>{{ v.title | escape }}</figcaption>
+      <figcaption>{{ v.title | escape }}{% if v.event %}<span>{{ v.event | escape }}</span>{% endif %}</figcaption>
     </figure>
     {% endfor %}
   </div>

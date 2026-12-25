@@ -1,3 +1,15 @@
-# The id is the part after "v=" in a YouTube URL.
-# - id: XXXXXXXXXXX
-#   title: Talk title
+# The id is the part after "v=" in a YouTube URL, without any "&t=". Newest first.
+# With 3, 5, 7... videos the first is shown full width, so rows stay even.
+# "event" is optional.
+- id: jIEQX81V12U
+  title: Build Productivity-Boosting AI Apps with PartyRock
+  event: AWS OnAir, re:Invent 2024
+- id: joD4Prw9eHE
+  title: Showcase Your PartyRock Apps with Playlists
+  event: AWS OnAir, New York Summit 2024
+- id: ul6zvvLkTT4
+  title: Continuous Compliance with AWS Management Tools
+  event: AWS re:Inforce 2019
+- id: qlVdUMcjfBY
+  title: Driving DevOps Transformation in Enterprises
+  event: AWS re:Invent 2018
